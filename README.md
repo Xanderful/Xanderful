@@ -11,10 +11,10 @@
 
 lumenfidei-inspired@win95-terminal:~$ whoami
 ═══════════════════════════════════════════════════════════════
-Xanderful // Bearded Leprechaun & 90s Kid
+<span style="color: gold;">Xanderful</span> // Bearded Leprechaun & 90s Kid
 Raised on dial-up, Windows 95, and pixel dreams
 Born in AZ, Living in MI | AI-Powered Coder, Faith-Fueled Shamrock Hacker
-Saved & Enabled by Jesus Christ, my Lord and Savior
+Saved & Enabled by <span style="color: purple;">Jesus Christ</span>, my Lord and Savior
 ═══════════════════════════════════════════════════════════════
 
 $ cat /etc/motd
@@ -32,10 +32,10 @@ $ cat /etc/motd
 │  creativity He gave me. All glory to Him!                  │
 └─────────────────────────────────────────────────────────────┘
 
-> "I am the light of the world. Whoever follows me will never walk in darkness, but will have the light of life."  
+> "<span style="color: gold;">I am the light of the world. Whoever follows me will never walk in darkness, but will have the light of life.</span>"  
 > — John 8:12
 
-Core truth: Jesus is Lord. He saves, sustains, and empowers.  
+Core truth: <span style="color: purple;">Jesus is Lord</span>. He saves, sustains, and empowers.  
 AI is just the latest tool in the toolbox God provides — I use it prayerfully to build for His kingdom.
 
 $ cat ~/.profile --with-ai-flag
